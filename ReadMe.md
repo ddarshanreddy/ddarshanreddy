@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am an Information Science Engineering student passionate about Artificial Intelligence, Machine Learning, and Full-Stack Development. I enjoy exploring emerging AI technologies and building innovative, real-world projects that solve practical problems. Always eager to learn, experiment, and transform ideas into impactful solutions through technology.
+I am an Information Science Engineering student passionate about Artificial Intelligence, Machine Learning, and Full-Stack Development, problem Solving. I enjoy exploring emerging AI technologies and building innovative, real-world projects that solve practical problems. Always eager to learn, experiment, and transform ideas into impactful solutions through technology.
 
 
 ## 🌐 Socials:
